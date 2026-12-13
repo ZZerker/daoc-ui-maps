@@ -1,0 +1,85 @@
+{
+  "repo": "ZZerker/daoc-ui-maps",
+  "tag": "v1.4.0",
+  "released": "2026-12-13",
+  "files": [
+    {
+      "name": "daoc-ui-maps-256-labels.zip",
+      "format": "dds",
+      "size": 256,
+      "labels": true,
+      "bytes": 7882814
+    },
+    {
+      "name": "daoc-ui-maps-256-nolabels.zip",
+      "format": "dds",
+      "size": 256,
+      "labels": false,
+      "bytes": 7830699
+    },
+    {
+      "name": "daoc-ui-maps-512-labels.zip",
+      "format": "dds",
+      "size": 512,
+      "labels": true,
+      "bytes": 28754120
+    },
+    {
+      "name": "daoc-ui-maps-512-nolabels.zip",
+      "format": "dds",
+      "size": 512,
+      "labels": false,
+      "bytes": 28645352
+    },
+    {
+      "name": "daoc-ui-maps-1024-labels.zip",
+      "format": "dds",
+      "size": 1024,
+      "labels": true,
+      "bytes": 109455018
+    },
+    {
+      "name": "daoc-ui-maps-1024-nolabels.zip",
+      "format": "dds",
+      "size": 1024,
+      "labels": false,
+      "bytes": 109280180
+    },
+    {
+      "name": "daoc-ui-maps-png-1024-labels.zip",
+      "format": "png",
+      "size": 1024,
+      "labels": true,
+      "bytes": 451306740
+    },
+    {
+      "name": "daoc-ui-maps-png-1024-nolabels.zip",
+      "format": "png",
+      "size": 1024,
+      "labels": false,
+      "bytes": 449686756
+    },
+    {
+      "name": "daoc-ui-maps-png-2048-labels.zip",
+      "format": "png",
+      "size": 2048,
+      "labels": true,
+      "bytes": 1523806157
+    },
+    {
+      "name": "daoc-ui-maps-png-2048-nolabels.zip",
+      "format": "png",
+      "size": 2048,
+      "labels": false,
+      "bytes": 1503688544
+    },
+    {
+      "name": "daoc-ui-maps-launcher-maps.zip",
+      "format": "launcher",
+      "size": 2048,
+      "labels": false,
+      "bytes": 136058790
+    }
+  ],
+  "zoneFile": "daoc-ui-maps-z{id}.png"
+}

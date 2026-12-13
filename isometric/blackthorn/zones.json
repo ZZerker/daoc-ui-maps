@@ -1,0 +1,582 @@
+{
+  "client": "blackthorn",
+  "generated": "2026-12-10",
+  "zones": [
+    {
+      "id": "001",
+      "name": "Salisbury Plains",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2335
+    },
+    {
+      "id": "002",
+      "name": "Black Mountains South",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2570
+    },
+    {
+      "id": "003",
+      "name": "Black Mountains North",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2559
+    },
+    {
+      "id": "004",
+      "name": "Dartmoor",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2521
+    },
+    {
+      "id": "006",
+      "name": "Cornwall",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2348
+    },
+    {
+      "id": "007",
+      "name": "Llyn Barfog",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2614
+    },
+    {
+      "id": "008",
+      "name": "Campacorentin Forest",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2413
+    },
+    {
+      "id": "009",
+      "name": "Avalon Marsh",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2469
+    },
+    {
+      "id": "010",
+      "name": "Lyonesse",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2334
+    },
+    {
+      "id": "011",
+      "name": "Forest Sauvage",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2549
+    },
+    {
+      "id": "012",
+      "name": "Snowdonia",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2537
+    },
+    {
+      "id": "013",
+      "name": "Caerwent",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2428
+    },
+    {
+      "id": "014",
+      "name": "Pennine Mountains",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2506
+    },
+    {
+      "id": "015",
+      "name": "Hadrian's Wall",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2450
+    },
+    {
+      "id": "016",
+      "name": "Old Sarum",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2309
+    },
+    {
+      "id": "017",
+      "name": "Rilan",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2407
+    },
+    {
+      "id": "018",
+      "name": "Dalton",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2429
+    },
+    {
+      "id": "020",
+      "name": "Brisworthy",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2404
+    },
+    {
+      "id": "064",
+      "name": "Aylesbury",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2437
+    },
+    {
+      "id": "100",
+      "name": "Vale of Mularn",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2578
+    },
+    {
+      "id": "101",
+      "name": "East Svealand",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2521
+    },
+    {
+      "id": "102",
+      "name": "West Svealand",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2475
+    },
+    {
+      "id": "103",
+      "name": "Gotar",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2590
+    },
+    {
+      "id": "104",
+      "name": "Muspelheim",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2650
+    },
+    {
+      "id": "105",
+      "name": "Myrkwood Forest",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2480
+    },
+    {
+      "id": "106",
+      "name": "Skona Ravine",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2407
+    },
+    {
+      "id": "107",
+      "name": "Vanern Swamp",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2415
+    },
+    {
+      "id": "108",
+      "name": "Raumarik",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2496
+    },
+    {
+      "id": "111",
+      "name": "Uppland",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2541
+    },
+    {
+      "id": "112",
+      "name": "Yggdra Forest",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2535
+    },
+    {
+      "id": "113",
+      "name": "Jamtland Mountains",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2546
+    },
+    {
+      "id": "114",
+      "name": "Erikstaad",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2412
+    },
+    {
+      "id": "115",
+      "name": "Odin's Gate",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2483
+    },
+    {
+      "id": "116",
+      "name": "Malmohus",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2370
+    },
+    {
+      "id": "117",
+      "name": "Arothi",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2454
+    },
+    {
+      "id": "118",
+      "name": "Carlingford",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2323
+    },
+    {
+      "id": "119",
+      "name": "Wyndham",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2416
+    },
+    {
+      "id": "121",
+      "name": "Frisia",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2342
+    },
+    {
+      "id": "122",
+      "name": "Kaupang",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2417
+    },
+    {
+      "id": "200",
+      "name": "Lough Derg",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2546
+    },
+    {
+      "id": "201",
+      "name": "Silvermine Mts.",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2506
+    },
+    {
+      "id": "202",
+      "name": "Shannon Estuary",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2434
+    },
+    {
+      "id": "203",
+      "name": "Cliffs of Moher",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2394
+    },
+    {
+      "id": "204",
+      "name": "Lough Gur",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2453
+    },
+    {
+      "id": "205",
+      "name": "Bog of Cullen",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2379
+    },
+    {
+      "id": "206",
+      "name": "Valley of Bri Leith",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2498
+    },
+    {
+      "id": "207",
+      "name": "Connacht",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2385
+    },
+    {
+      "id": "208",
+      "name": "Cursed Forest",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2448
+    },
+    {
+      "id": "210",
+      "name": "Mount Collory",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2573
+    },
+    {
+      "id": "211",
+      "name": "Cruachan Gorge",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2599
+    },
+    {
+      "id": "212",
+      "name": "Breifine",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2534
+    },
+    {
+      "id": "213",
+      "name": "Meath",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2374
+    },
+    {
+      "id": "214",
+      "name": "Emain Macha",
+      "realm": "All Realms",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2564
+    },
+    {
+      "id": "215",
+      "name": "Dunshire",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2415
+    },
+    {
+      "id": "216",
+      "name": "Sheeroe Hills",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2431
+    },
+    {
+      "id": "217",
+      "name": "Torrylin",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2342
+    },
+    {
+      "id": "218",
+      "name": "Kilcullen",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2414
+    },
+    {
+      "id": "219",
+      "name": "Saeranthal",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2406
+    },
+    {
+      "id": "225",
+      "name": "Aberillan",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2448
+    },
+    {
+      "id": "260",
+      "name": "Chiltern",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2410
+    },
+    {
+      "id": "261",
+      "name": "Sherborne",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2388
+    },
+    {
+      "id": "262",
+      "name": "Stoneleigh",
+      "realm": "Albion",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2424
+    },
+    {
+      "id": "266",
+      "name": "Holmestrand",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2471
+    },
+    {
+      "id": "267",
+      "name": "Nittedal",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2310
+    },
+    {
+      "id": "268",
+      "name": "Stavgaard",
+      "realm": "Midgard",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2413
+    },
+    {
+      "id": "272",
+      "name": "Tullamore",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2419
+    },
+    {
+      "id": "273",
+      "name": "Moycullen",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2416
+    },
+    {
+      "id": "274",
+      "name": "Broughshane",
+      "realm": "Hibernia",
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2343
+    },
+    {
+      "id": "299",
+      "name": "Old Thidranki",
+      "realm": null,
+      "type": "Outdoor",
+      "width": 4192,
+      "height": 2547
+    },
+    {
+      "id": "026",
+      "name": "Camelot",
+      "realm": "Albion",
+      "type": "Capitol",
+      "width": 3092,
+      "height": 2586
+    },
+    {
+      "id": "120",
+      "name": "Jordheim",
+      "realm": "Midgard",
+      "type": "Capitol",
+      "width": 3513,
+      "height": 2663
+    },
+    {
+      "id": "209",
+      "name": "Tir na Nog",
+      "realm": "Hibernia",
+      "type": "Capitol",
+      "width": 4192,
+      "height": 3305
+    }
+  ]
+}

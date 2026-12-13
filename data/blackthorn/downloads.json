@@ -1,0 +1,50 @@
+{
+  "repo": "ZZerker/daoc-ui-maps",
+  "tag": "v1.4.0-blackthorn",
+  "released": "2026-12-13",
+  "files": [
+    {
+      "name": "blackthorn-ui-maps-256-nolabels.zip",
+      "format": "dds",
+      "size": 256,
+      "labels": false,
+      "bytes": 2458587
+    },
+    {
+      "name": "blackthorn-ui-maps-512-nolabels.zip",
+      "format": "dds",
+      "size": 512,
+      "labels": false,
+      "bytes": 9230954
+    },
+    {
+      "name": "blackthorn-ui-maps-1024-nolabels.zip",
+      "format": "dds",
+      "size": 1024,
+      "labels": false,
+      "bytes": 35782660
+    },
+    {
+      "name": "blackthorn-ui-maps-2048-nolabels.zip",
+      "format": "dds",
+      "size": 2048,
+      "labels": false,
+      "bytes": 143342088
+    },
+    {
+      "name": "blackthorn-ui-maps-png-1024-nolabels.zip",
+      "format": "png",
+      "size": 1024,
+      "labels": false,
+      "bytes": 157442482
+    },
+    {
+      "name": "blackthorn-ui-maps-png-2048-nolabels.zip",
+      "format": "png",
+      "size": 2048,
+      "labels": false,
+      "bytes": 566335911
+    }
+  ],
+  "zoneFile": "blackthorn-ui-maps-z{id}.png"
+}
