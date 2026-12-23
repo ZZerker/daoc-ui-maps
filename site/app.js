@@ -491,10 +491,36 @@ function launcherPanel(data, files) {
   );
 }
 
+const WARMAP_VARIANTS = [
+  { labels: true, text: "Zone names" },
+  { labels: false, text: "No names" },
+];
+
+function warMapPanel(data, files) {
+  const variants = WARMAP_VARIANTS.map((variant) => ({ ...variant, file: files.find((f) => f.format === "warmap" && f.labels === variant.labels) })).filter((v) => v.file);
+  if (!variants.length) {
+    return null;
+  }
+  const links = variants.map(({ text, file }) =>
+    el("a", { class: "pill-outline", href: fileUrl(data, file), text: `${text}, ${megabytes(file.bytes)}`, "aria-label": `Download war maps, ${text.toLowerCase()}, ${megabytes(file.bytes)}` }),
+  );
+  return el(
+    "section",
+    { class: "pack pack-wide" },
+    el(
+      "div",
+      {},
+      el("h3", { text: "War maps" }),
+      el("p", { class: "pack-text", text: "The small frontier maps of the realm war window in the TokaZerk UI. The zip holds a warmap folder: unzip it into your UI folder." }),
+    ),
+    el("div", { class: "pack-action" }, ...links),
+  );
+}
+
 function packPanels(data, files) {
   const sorted = sortFiles(files);
   const primary = pickPrimary(sorted);
-  const panels = [...FORMATS.map((format) => packPanel(data, sorted, format, primary)), launcherPanel(data, files)];
+  const panels = [...FORMATS.map((format) => packPanel(data, sorted, format, primary)), warMapPanel(data, files), launcherPanel(data, files)];
   return el("div", { class: "packs" }, ...panels.filter(Boolean));
 }
 
