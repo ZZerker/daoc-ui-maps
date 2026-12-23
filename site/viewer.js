@@ -60,8 +60,7 @@ function clamp(value, min, max) {
 }
 
 function pad2(n) {
-  return String(n).padStart(2, "0"); // taste-skill-ignore: file names use two-digit level numbers
-}
+  return String(n).padStart(2, "0");}
 
 function writeUrl() {
   const next = new URLSearchParams();
@@ -530,7 +529,8 @@ async function start() {
   nameEl.textContent = zone.name;
   document.title = `${zone.name}, DAoC UI maps`;
   const [labelData, downloads] = await Promise.all([
-    zone.labels ? fetchOptional(`data/${client}/labels/z${zone.id}.json`) : Promise.resolve(null),
+    // Blackthorn draws its own labels in game, so its maps show none
+    zone.labels && client !== "blackthorn" ? fetchOptional(`data/${client}/labels/z${zone.id}.json`) : Promise.resolve(null),
     fetchOptional(`data/${client}/downloads.json`),
   ]);
   try {

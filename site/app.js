@@ -18,7 +18,13 @@ const STORAGE_KEY = "daoc-ui-maps.client";
 const SKELETON_TILES = 12;
 
 const main = document.getElementById("main");
-const state = { client: "eden", type: "all", realm: "all", q: "", view: "maps" };
+const SORTS = [
+  { key: "id", label: "Sort: Zone ID" },
+  { key: "name", label: "Sort: Name" },
+  { key: "type", label: "Sort: Type" },
+  { key: "realm", label: "Sort: Realm" },
+];
+const state = { client: "eden", type: "all", realm: "all", q: "", sort: "id", view: "maps" };
 const zoneCache = new Map();
 const downloadCache = new Map();
 let zones = null;
@@ -77,6 +83,8 @@ function readState() {
   const realm = params.get("realm");
   state.realm = REALMS.some((r) => r.value === realm) ? realm : "all";
   state.q = params.get("q") || "";
+  const sort = params.get("sort");
+  state.sort = SORTS.some((s) => s.key === sort) ? sort : "id";
   state.view = location.hash === "#downloads" ? "downloads" : "maps";
 }
 
@@ -91,6 +99,9 @@ function queryString() {
   }
   if (state.q) {
     params.set("q", state.q);
+  }
+  if (state.sort !== "id") {
+    params.set("sort", state.sort);
   }
   return params.toString();
 }
@@ -190,12 +201,38 @@ function queryMatches(zone, query) {
   return !query || normalize(zone.name).includes(query) || zone.id.includes(query);
 }
 
+const TYPE_ORDER = ["Outdoor", "Capitol", "Dungeons", "Battlegrounds", "Instances", "Indoor"];
+const REALM_ORDER = ["Albion", "Midgard", "Hibernia", "All Realms"];
+
+// rank of a value in a fixed order; unknown values go last
+function rank(order, value) {
+  const index = order.indexOf(value);
+  return index < 0 ? order.length : index;
+}
+
+function compareZones(a, b) {
+  const byName = a.name.localeCompare(b.name, "en");
+  if (state.sort === "name") {
+    return byName;
+  }
+  if (state.sort === "id") {
+    return a.id.localeCompare(b.id, "en", { numeric: true });
+  }
+  if (state.sort === "type") {
+    return rank(TYPE_ORDER, a.type) - rank(TYPE_ORDER, b.type) || byName;
+  }
+  if (state.sort === "realm") {
+    return rank(REALM_ORDER, a.realm) - rank(REALM_ORDER, b.realm) || byName;
+  }
+  return a.id.localeCompare(b.id, "en", { numeric: true });
+}
+
 function filterZones() {
   const query = normalize(state.q.trim());
   const base = zones.zones.filter((zone) => realmMatches(zone) && queryMatches(zone, query));
   const counts = Object.fromEntries(TYPES.map((t) => [t.key, base.filter((z) => t.match(z.type)).length]));
   const type = TYPES.find((t) => t.key === state.type);
-  return { shown: base.filter((z) => type.match(z.type)), counts };
+  return { shown: base.filter((z) => type.match(z.type)).sort(compareZones), counts };
 }
 
 function emptyMessage() {
@@ -314,6 +351,25 @@ function buildSelect() {
   return select;
 }
 
+function buildSort() {
+  const select = el("select", { class: "select", "aria-label": "Sort zones" }, ...SORTS.map((s) => el("option", { value: s.key, text: s.label })));
+  select.value = state.sort;
+  select.addEventListener("change", () => {
+    state.sort = select.value;
+    update();
+  });
+  return select;
+}
+
+// topic: "ui" for the DDS pack, "launcher" for the launcher images; null when the client has no guide for it
+// (Blackthorn: the map installer replaces the manual steps)
+function installButton(topic) {
+  if (!INSTALL[state.client]?.[topic]) {
+    return null;
+  }
+  return el("button", { class: "pill install-button", type: "button", text: "How to install", onclick: () => openInstall(state.client, topic) });
+}
+
 function buildSearch() {
   const input = el("input", { class: "search", id: "find", type: "search", placeholder: "Name or id", autocomplete: "off", spellcheck: "false" });
   input.value = state.q;
@@ -338,7 +394,7 @@ function renderMaps() {
   const titleRow = el("div", { class: "title-row" }, el("div", {}, el("h1", { text: "Zone maps" }), clientSwitch(), refs.sub));
   const downloadBlock = el("section", { class: "dl-block" });
   const find = el("div", { class: "find" }, el("label", { for: "find", text: "Find a zone" }), refs.search);
-  const filters = el("div", { class: "filters" }, buildCards(), refs.select, find);
+  const filters = el("div", { class: "filters" }, buildCards(), refs.select, buildSort(), find);
   const head = el("div", { class: "maps-head" }, el("h2", { text: "Maps" }), refs.count);
   main.replaceChildren(titleRow, downloadBlock, filters, head, refs.grid);
   update();
@@ -374,7 +430,7 @@ function clientSwitch() {
 }
 
 const FORMATS = [
-  { key: "dds", title: "DDS for the DAoC UI", text: "Zone, level and region maps as DXT1 DDS, the format the DAoC client loads for custom UI maps. Unzip into the Maps folder of your UI. 512 px suits most UIs." },
+  { key: "dds", install: "ui", title: "DDS for the DAoC UI", text: "Zone, level and region maps as DXT1 DDS, the format the DAoC client loads for custom UI maps. The zip holds a Maps folder: unzip it into your UI folder. 512 px suits most UIs." },
   { key: "png", title: "PNG images", text: "One full color PNG per zone, for wikis, printing or editing." },
 ];
 
@@ -410,13 +466,36 @@ function packPanel(data, files, format, primary) {
     ),
   );
   const table = el("table", {}, el("thead", {}, head), el("tbody", {}, ...body));
-  return el("section", { class: "pack" }, el("h3", { text: format.title }), el("p", { class: "pack-text", text: format.text }), el("div", { class: "table-wrap" }, table));
+  const button = format.install ? installButton(format.install) : null;
+  const heading = button ? el("div", { class: "pack-head" }, el("h3", { text: format.title }), button) : el("h3", { text: format.title });
+  return el("section", { class: "pack" }, heading,el("p", { class: "pack-text", text: format.text }), el("div", { class: "table-wrap" }, table));
+}
+
+// one file, no size or label variants, so no table
+function launcherPanel(data, files) {
+  const file = files.find((f) => f.format === "launcher");
+  if (!file) {
+    return null;
+  }
+  const link = el("a", { class: "pill-outline", href: fileUrl(data, file), text: megabytes(file.bytes), "aria-label": `Download launcher maps, ${megabytes(file.bytes)}` });
+  return el(
+    "section",
+    { class: "pack pack-wide" },
+    el(
+      "div",
+      {},
+      el("h3", { text: "Launcher maps" }),
+      el("p", { class: "pack-text", text: "Zone images for the Eden launcher map view, 2048 px JPG without labels. Copy them over the zone images in the launcher's zones folder." }),
+    ),
+    el("div", { class: "pack-action" }, installButton("launcher"), link),
+  );
 }
 
 function packPanels(data, files) {
   const sorted = sortFiles(files);
   const primary = pickPrimary(sorted);
-  return el("div", { class: "packs" }, ...FORMATS.map((format) => packPanel(data, sorted, format, primary)).filter(Boolean));
+  const panels = [...FORMATS.map((format) => packPanel(data, sorted, format, primary)), launcherPanel(data, files)];
+  return el("div", { class: "packs" }, ...panels.filter(Boolean));
 }
 
 async function fillDownloadBlock(box) {
@@ -576,7 +655,89 @@ function onHashChange() {
   window.scrollTo(0, 0);
 }
 
+// ---------- install help ----------
+
+// Install folders differ per player, so every step starts from a folder the player can find themselves
+const UI_STEPS = [
+  { lead: "Open your game folder", detail: "The folder you installed the game into, the one with camelot.exe in it." },
+  { lead: "Go to your UI folder", detail: "For the TokaZerk UI:", path: "ui\\custom" },
+  { lead: "Back up the Maps folder in it", detail: "Copy it somewhere safe, so you can go back." },
+  { lead: "Unzip the pack into the UI folder and overwrite the old files", detail: "The pack already holds a Maps folder, so unzip into ui\\custom, not into ui\\custom\\Maps. When Windows asks, choose Replace the files in the destination." },
+];
+
+const INSTALL = {
+  eden: {
+    ui: { steps: UI_STEPS, notes: [] },
+    launcher: {
+      steps: [
+        { lead: "Open the launcher's zone images", detail: "Copy this path and paste it into the Windows Explorer address bar. It is the default install folder; if you installed the launcher elsewhere, start from that folder instead.", path: "C:\\Program Files\\Eden Launcher\\resources\\app.asar.unpacked\\out\\renderer\\zones", copy: true },
+        { lead: "Back up that folder", detail: "Copy it somewhere safe, so you can go back." },
+        { lead: "Copy the JPG files from the pack into it and overwrite the old ones", detail: "When Windows asks, choose Replace the files in the destination. It also asks for administrator rights in Program Files." },
+        { lead: "Do the same for the strip folder", detail: "The strip folder in the pack holds the narrow zone headers. Copy its JPG files into the strip folder inside the zones folder and overwrite the old ones." },
+      ],
+      notes: [
+        "When the launcher patches its map files, it brings the original images back. That does not happen often; copy the files again afterwards.",
+      ],
+    },
+  },
+};
+
+const TOPIC_NAMES = { ui: "the UI maps", launcher: "the launcher maps" };
+
+function copyText(text, button) {
+  const done = (label) => {
+    button.textContent = label;
+    setTimeout(() => {
+      button.textContent = "Copy";
+    }, 1600);
+  };
+  if (navigator.clipboard?.writeText) {
+    navigator.clipboard.writeText(text).then(() => done("Copied"), () => done("Select and copy"));
+  } else {
+    done("Select and copy");
+  }
+}
+
+function stepItem(step) {
+  const item = el("li", { class: "step" }, el("span", { class: "step-lead", text: step.lead }), el("span", { class: "step-detail", text: step.detail }));
+  if (step.path && step.copy) {
+    const button = el("button", { class: "copy", type: "button", text: "Copy", "aria-label": `Copy ${step.path}` });
+    button.addEventListener("click", () => copyText(step.path, button));
+    item.append(el("div", { class: "path-row" }, el("code", { class: "path", text: step.path }), button));
+  } else if (step.path) {
+    item.append(el("code", { class: "path", text: step.path }));
+  }
+  return item;
+}
+
+function renderInstall(dialog, client, topic) {
+  const guide = INSTALL[client][topic];
+  const close = el("button", { class: "copy", type: "button", text: "Close", onclick: () => dialog.close() });
+  const body = [el("ol", { class: "steps" }, ...guide.steps.map(stepItem))];
+  if (guide.notes.length) {
+    body.push(el("section", { class: "install-notes" }, el("h3", { text: "Good to know" }), el("ul", {}, ...guide.notes.map((note) => el("li", { text: note })))));
+  }
+  dialog.replaceChildren(el("div", { class: "install-head" }, el("h2", { id: "install-title", text: `Install ${TOPIC_NAMES[topic]} (${CLIENTS[client]})` }), close), ...body);
+}
+
+function openInstall(client, topic) {
+  if (!INSTALL[client]?.[topic]) {
+    return;
+  }
+  const dialog = document.getElementById("install-dialog");
+  renderInstall(dialog, client, topic);
+  if (!dialog.open) {
+    dialog.showModal();
+  }
+}
+
 function wireShell() {
+  const dialog = document.getElementById("install-dialog");
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) {
+      dialog.close();
+    }
+  });
   document.querySelector('[data-nav="maps"]').addEventListener("click", onShowMaps);
   document.querySelector('[data-nav="downloads"]').addEventListener("click", onShowDownloads);
   document.getElementById("brand").addEventListener("click", onShowMaps);
