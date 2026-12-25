@@ -1,0 +1,99 @@
+{
+  "repo": "ZZerker/daoc-ui-maps",
+  "tag": "v1.5.0",
+  "released": "2026-12-25",
+  "files": [
+    {
+      "name": "daoc-ui-maps-256-labels.zip",
+      "format": "dds",
+      "size": 256,
+      "labels": true,
+      "bytes": 7719670
+    },
+    {
+      "name": "daoc-ui-maps-256-nolabels.zip",
+      "format": "dds",
+      "size": 256,
+      "labels": false,
+      "bytes": 7664422
+    },
+    {
+      "name": "daoc-ui-maps-512-labels.zip",
+      "format": "dds",
+      "size": 512,
+      "labels": true,
+      "bytes": 28171365
+    },
+    {
+      "name": "daoc-ui-maps-512-nolabels.zip",
+      "format": "dds",
+      "size": 512,
+      "labels": false,
+      "bytes": 28057257
+    },
+    {
+      "name": "daoc-ui-maps-1024-labels.zip",
+      "format": "dds",
+      "size": 1024,
+      "labels": true,
+      "bytes": 107080039
+    },
+    {
+      "name": "daoc-ui-maps-1024-nolabels.zip",
+      "format": "dds",
+      "size": 1024,
+      "labels": false,
+      "bytes": 106896209
+    },
+    {
+      "name": "daoc-ui-maps-png-1024-labels.zip",
+      "format": "png",
+      "size": 1024,
+      "labels": true,
+      "bytes": 436887009
+    },
+    {
+      "name": "daoc-ui-maps-png-1024-nolabels.zip",
+      "format": "png",
+      "size": 1024,
+      "labels": false,
+      "bytes": 435180326
+    },
+    {
+      "name": "daoc-ui-maps-png-2048-labels.zip",
+      "format": "png",
+      "size": 2048,
+      "labels": true,
+      "bytes": 1463310980
+    },
+    {
+      "name": "daoc-ui-maps-png-2048-nolabels.zip",
+      "format": "png",
+      "size": 2048,
+      "labels": false,
+      "bytes": 1444084248
+    },
+    {
+      "name": "daoc-ui-maps-warmaps-labels.zip",
+      "format": "warmap",
+      "size": 256,
+      "labels": true,
+      "bytes": 1149696
+    },
+    {
+      "name": "daoc-ui-maps-warmaps-nolabels.zip",
+      "format": "warmap",
+      "size": 256,
+      "labels": false,
+      "bytes": 1165647
+    },
+    {
+      "name": "daoc-ui-maps-launcher-maps.zip",
+      "format": "launcher",
+      "size": 2048,
+      "labels": false,
+      "bytes": 135783704
+    }
+  ],
+  "zoneFile": "daoc-ui-maps-z{id}.png"
+}

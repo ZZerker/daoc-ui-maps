@@ -1,0 +1,1022 @@
+{
+  "client": "blackthorn",
+  "source": "bt_light_all",
+  "generated": "2026-12-13",
+  "zones": [
+    {
+      "id": "000",
+      "name": "Camelot Hills",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "001",
+      "name": "Salisbury Plains",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "002",
+      "name": "Black Mtns. South",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "003",
+      "name": "Black Mtns. North",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "004",
+      "name": "Dartmoor",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "006",
+      "name": "Cornwall",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "007",
+      "name": "Llyn Barfog",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "008",
+      "name": "Campacorentin Forest",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "009",
+      "name": "Avalon Marsh",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "010",
+      "name": "Lyonesse",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "011",
+      "name": "Forest Sauvage",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "012",
+      "name": "Snowdonia",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "013",
+      "name": "Caerwent",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "014",
+      "name": "Pennine Mountains",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "015",
+      "name": "Hadrian\u0027s Wall",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "016",
+      "name": "Old Sarum",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "017",
+      "name": "Rilan",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "018",
+      "name": "Dalton",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "019",
+      "name": "Stonehenge Barrows",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 16622,
+        "offsetY": 13583,
+        "width": 12694
+      },
+      "labels": true,
+      "levels": [
+        {
+          "index": 0,
+          "name": "Upper Barrows",
+          "z": 15399,
+          "depth": 2206
+        },
+        {
+          "index": 1,
+          "name": "Lower Barrows",
+          "z": 13399,
+          "depth": 2000
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "name": "Brisworthy",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "021",
+      "name": "Tomb of Mithra",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 12412,
+        "offsetY": 17710,
+        "width": 13766
+      },
+      "labels": true
+    },
+    {
+      "id": "022",
+      "name": "Keltoi Fogou",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 21729,
+        "offsetY": 19734,
+        "width": 7808
+      },
+      "labels": true
+    },
+    {
+      "id": "023",
+      "name": "Catacombs of Cardova",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 15007,
+        "offsetY": 20143,
+        "width": 17233
+      },
+      "labels": true
+    },
+    {
+      "id": "024",
+      "name": "Tepok\u0027s Mine",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 20390,
+        "offsetY": 16323,
+        "width": 10969
+      },
+      "labels": true
+    },
+    {
+      "id": "026",
+      "name": "City of Camelot",
+      "realm": "Albion",
+      "expansion": "Classic",
+      "type": "Capitol",
+      "size": 2048,
+      "frame": {
+        "offsetX": 21900,
+        "offsetY": 13350,
+        "width": 11200
+      },
+      "labels": true
+    },
+    {
+      "id": "064",
+      "name": "Aylesbury",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "100",
+      "name": "Vale of Mularn",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "101",
+      "name": "East Svealand",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "102",
+      "name": "West Svealand",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "103",
+      "name": "Gotar",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "104",
+      "name": "Muspelheim",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "105",
+      "name": "Myrkwood Forest",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "106",
+      "name": "Skona Ravine",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "107",
+      "name": "Vanern Swamp",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "108",
+      "name": "Raumarik",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "111",
+      "name": "Uppland",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "112",
+      "name": "Yggdra Forest",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "113",
+      "name": "Jamtland Mountains",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "114",
+      "name": "Erikstaad",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "115",
+      "name": "Odin\u0027s Gate",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "116",
+      "name": "Malmohus",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "117",
+      "name": "Arothi",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "118",
+      "name": "Carlingford",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "119",
+      "name": "Wyndham",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "120",
+      "name": "Jordheim",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Capitol",
+      "size": 2048,
+      "frame": {
+        "offsetX": 18580,
+        "offsetY": 17917,
+        "width": 11455
+      },
+      "labels": true
+    },
+    {
+      "id": "121",
+      "name": "Frisia",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "122",
+      "name": "Kaupang",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "125",
+      "name": "Spindelhalla",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 18600,
+        "offsetY": 18046,
+        "width": 10733
+      },
+      "labels": true,
+      "levels": [
+        {
+          "index": 0,
+          "name": "Upper Spindelhalla",
+          "z": 15653,
+          "depth": 4000
+        },
+        {
+          "index": 1,
+          "name": "Lower Spindelhalla",
+          "z": 14151,
+          "depth": 1502
+        }
+      ]
+    },
+    {
+      "id": "126",
+      "name": "Vendo Caverns",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 17307,
+        "offsetY": 20027,
+        "width": 8041
+      },
+      "labels": true
+    },
+    {
+      "id": "127",
+      "name": "Varulvhamn",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 7676,
+        "offsetY": 11157,
+        "width": 19880
+      },
+      "labels": true
+    },
+    {
+      "id": "128",
+      "name": "Cursed Tomb",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 21729,
+        "offsetY": 19734,
+        "width": 7808
+      },
+      "labels": true
+    },
+    {
+      "id": "129",
+      "name": "Nisse\u0027s Lair",
+      "realm": "Midgard",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 17244,
+        "offsetY": 19507,
+        "width": 14282
+      },
+      "labels": true
+    },
+    {
+      "id": "200",
+      "name": "Lough Derg",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "201",
+      "name": "Silvermine Mts.",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "202",
+      "name": "Shannon Estuary",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "203",
+      "name": "Cliffs of Moher",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "204",
+      "name": "Lough Gur",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "205",
+      "name": "Bog of Cullen",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "206",
+      "name": "Valley of Bri Leith",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "207",
+      "name": "Connacht",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "208",
+      "name": "Cursed Forest",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "209",
+      "name": "Tir na Nog",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Capitol",
+      "size": 2048,
+      "frame": {
+        "offsetX": 9900,
+        "offsetY": 15750,
+        "width": 17400
+      },
+      "labels": true
+    },
+    {
+      "id": "210",
+      "name": "Mount Collory",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "211",
+      "name": "Cruachan Gorge",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "212",
+      "name": "Breifine",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "213",
+      "name": "Meath",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "214",
+      "name": "Emain Macha",
+      "realm": "All Realms",
+      "expansion": "Old Frontiers",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "215",
+      "name": "Dunshire",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "216",
+      "name": "Sheeroe Hills",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "217",
+      "name": "Torrylin",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "218",
+      "name": "Kilcullen",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "219",
+      "name": "Saeranthal",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "220",
+      "name": "Coruscating Mine",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 17885,
+        "offsetY": 13632,
+        "width": 13427
+      },
+      "labels": true
+    },
+    {
+      "id": "221",
+      "name": "Muire Tomb",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 19546,
+        "offsetY": 18475,
+        "width": 11783
+      },
+      "labels": true
+    },
+    {
+      "id": "222",
+      "name": "Spraggon Den",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 17913,
+        "offsetY": 17347,
+        "width": 12154
+      },
+      "labels": true
+    },
+    {
+      "id": "223",
+      "name": "Koalinth Caverns",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 16610,
+        "offsetY": 16296,
+        "width": 15157
+      },
+      "labels": true
+    },
+    {
+      "id": "224",
+      "name": "Treibh Caillte",
+      "realm": "Hibernia",
+      "expansion": "Classic",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 17452,
+        "offsetY": 16125,
+        "width": 11664
+      },
+      "labels": true
+    },
+    {
+      "id": "225",
+      "name": "Aberillan",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "246",
+      "name": "Dodens Gruva",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 18452,
+        "offsetY": 16125,
+        "width": 21707
+      },
+      "labels": true
+    },
+    {
+      "id": "248",
+      "name": "Summoner\u0027s Hall",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 12000,
+        "offsetY": 17000,
+        "width": 25000
+      },
+      "labels": true
+    },
+    {
+      "id": "249",
+      "name": "Darkness Falls",
+      "realm": "All Realms",
+      "expansion": "New Frontiers",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 46,
+        "offsetY": 797,
+        "width": 43414
+      },
+      "labels": true,
+      "levels": [
+        {
+          "index": 0,
+          "name": "Map 1",
+          "z": 20801,
+          "depth": 3549
+        },
+        {
+          "index": 1,
+          "name": "Map 2",
+          "z": 19126,
+          "depth": 1675
+        },
+        {
+          "index": 2,
+          "name": "Map 3",
+          "z": 17901,
+          "depth": 1225
+        },
+        {
+          "index": 3,
+          "name": "Map 4",
+          "z": 16701,
+          "depth": 1200
+        },
+        {
+          "index": 4,
+          "name": "Map 5",
+          "z": 14901,
+          "depth": 1800
+        },
+        {
+          "index": 5,
+          "name": "Map 6",
+          "z": 12800,
+          "depth": 2101
+        }
+      ]
+    },
+    {
+      "id": "260",
+      "name": "Chiltern",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "261",
+      "name": "Sherborne",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "262",
+      "name": "Stoneleigh",
+      "realm": "Albion",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "266",
+      "name": "Holmestrand",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "267",
+      "name": "Nittedal",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "268",
+      "name": "Stavgaard",
+      "realm": "Midgard",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "272",
+      "name": "Tullamore",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "273",
+      "name": "Moycullen",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "274",
+      "name": "Broughshane",
+      "realm": "Hibernia",
+      "expansion": "Foundations",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "276",
+      "name": "Marfach Caverns",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 13000,
+        "offsetY": 18000,
+        "width": 20000
+      },
+      "labels": true
+    },
+    {
+      "id": "277",
+      "name": "Hall of the Corrupt",
+      "type": "Dungeons",
+      "size": 2048,
+      "frame": {
+        "offsetX": 15000,
+        "offsetY": 21500,
+        "width": 13000
+      },
+      "labels": true
+    },
+    {
+      "id": "299",
+      "name": "Old Thidranki",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    },
+    {
+      "id": "500",
+      "name": "Modernagrav Copy",
+      "type": "Outdoor",
+      "size": 2048,
+      "labels": true
+    }
+  ]
+}
